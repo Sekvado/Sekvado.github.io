@@ -82,7 +82,8 @@ text, per the identity.
 
 **Logo.** The stacked lockup with the white wordmark, on Ink — one of the three
 backgrounds the identity allows full colour on. Font Awesome is gone; the footer
-holds nothing but the template credit, and the page has no other links.
+holds the page's only links: **Sign in** (to `https://public.sekvado.com/login`,
+same tab), **Newsletters** (`/nyhedsbreve/`) and the template credit.
 
 ## Domain
 
