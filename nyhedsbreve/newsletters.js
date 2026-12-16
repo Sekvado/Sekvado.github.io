@@ -7,6 +7,7 @@
 
   var BASE = String(window.SEKVADO_API_BASE || '').replace(/\/+$/, '');
   var root = document.getElementById('archive-body');
+  var head = document.getElementById('archive-head'); // one newsletter's title, beside the letter
   var isView = /\/vis(\/(index\.html)?)?$/.test(location.pathname);
   var UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
@@ -23,6 +24,7 @@
 
   function show() {
     root.textContent = '';
+    if (head) head.textContent = '';
     Array.prototype.forEach.call(arguments, function (n) { root.appendChild(n); });
   }
 
@@ -56,7 +58,7 @@
   }
 
   function retryButton(run) {
-    var b = el('button', { type: 'button', 'class': 'archive-button', text: 'Prøv igen' });
+    var b = el('button', { type: 'button', 'class': 'button', text: 'Prøv igen' });
     b.addEventListener('click', run);
     return b;
   }
@@ -80,7 +82,7 @@
     var thumb = src.length
       ? el('img', {
         'class': 'th', alt: '', loading: 'lazy', src: src[0].url, width: src[0].width, height: src[0].height,
-        srcset: src.map(function (s) { return s.url + ' ' + s.width + 'w'; }).join(', '), sizes: '(min-width: 737px) 128px, 100vw'
+        srcset: src.map(function (s) { return s.url + ' ' + s.width + 'w'; }).join(', '), sizes: '(min-width: 700px) 176px, 100vw'
       })
       : el('span', { 'class': 'th none', 'aria-hidden': 'true' });
     var title = el('h2', null, [el('a', { href: '/nyhedsbreve/vis/?id=' + encodeURIComponent(item.newsletterId), text: item.subject })]);
@@ -151,7 +153,7 @@
       'ratio-' + String(block.ratio || 'ORIGINAL').toLowerCase()].join(' ');
     var img = el('img', {
       src: big.url, width: big.width, height: big.height, alt: block.decorative ? '' : (block.alt || ''), loading: 'lazy',
-      srcset: src.map(function (s) { return s.url + ' ' + s.width + 'w'; }).join(', '), sizes: '(min-width: 737px) 760px, 100vw'
+      srcset: src.map(function (s) { return s.url + ' ' + s.width + 'w'; }).join(', '), sizes: '(min-width: 940px) 600px, 100vw'
     });
     return el('figure', { 'class': cls }, [img, block.caption ? el('figcaption', { text: block.caption }) : null]);
   }
@@ -226,7 +228,7 @@
     document.title = 'Nyhedsbrevet findes ikke — Sekvado';
     show(el('div', { 'class': 'msg', role: 'status' }, message('h1', 'Nyhedsbrevet findes ikke',
       ['Det er måske trukket tilbage, eller adressen er forkert. Se de nyhedsbreve, der er offentliggjort.'],
-      el('a', { 'class': 'archive-button', href: '/nyhedsbreve/', text: 'Til nyhedsbreve' }))));
+      el('a', { 'class': 'button', href: '/nyhedsbreve/', text: 'Til nyhedsbreve' }))));
   }
 
   function draw(n, want) {
@@ -262,11 +264,12 @@
         document.createTextNode(en ? ' by Sekvado' : ' af Sekvado')]) : null,
       n.editedAt ? el('span', { 'class': 'pill', text: en ? 'Edited' : 'Redigeret' }) : null]);
     var closing = el('p', { 'class': 'closing', text: en
-      ? "This is the web version of Sekvado's newsletter. Members get it in Club and by e-mail."
-      : 'Det her er webudgaven af Sekvados nyhedsbrev. Medlemmer får det i Club og på e-mail.' });
+      ? "This is the web version of Sekvado's newsletter. Members of clubs that use Sekvado get it in Sekvado Club and by email."
+      : 'Det her er webudgaven af Sekvados nyhedsbrev. Medlemmer af klubber, der bruger Sekvado, får det i Sekvado Club og på e\u2011mail.' });
 
-    show(toggle || document.createComment(''), el('article', { lang: L }, [
-      el('h1', { 'class': 'subj', text: v.subject }), meta, body, closing]));
+    show(el('article', { lang: L }, [body, closing]));
+    if (toggle) head.appendChild(toggle);
+    head.appendChild(el('div', { lang: L }, [el('h1', { text: v.subject }), meta]));
   }
 
   if (!BASE) failed(isView ? 'Nyhedsbrevet kunne ikke hentes' : 'Nyhedsbrevene kunne ikke hentes', ['Tjek din forbindelse og prøv igen.'], isView ? loadOne : loadList);

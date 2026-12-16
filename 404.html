@@ -1,31 +1,53 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Page not found — Sekvado</title>
-		<meta name="robots" content="noindex" />
-		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-		<link rel="icon" href="/favicon.ico" sizes="32x32" />
-		<meta name="theme-color" content="#17181C" />
-		<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-latin-wght-normal.woff2" crossorigin />
-		<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin-wght-normal.woff2" crossorigin />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><style>body.is-preload #bg { opacity: 1; }</style></noscript>
-	</head>
-	<body class="is-preload">
-
-		<!-- First slide is in the markup so it paints before JS runs; main.js
-		     reuses this element instead of creating a second copy. -->
-			<div id="bg">
-				<div class="visible top" style="background-image: url('images/Riding_on_road_with_trees_1920x.jpg'); background-position: center;"></div>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Page not found — Sekvado</title>
+	<meta name="robots" content="noindex">
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+	<link rel="icon" href="/favicon.ico" sizes="32x32">
+	<meta name="theme-color" content="#17181C">
+	<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-latin-wght-normal.woff2" crossorigin>
+	<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin-wght-normal.woff2" crossorigin>
+	<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+	<header class="wrap bar">
+		<a href="/"><img src="/images/logo-horizontal.svg" alt="Sekvado, to the front page" width="141" height="48"></a>
+		<nav aria-label="Menu">
+			<a href="https://public.sekvado.com/login">Sign in</a>
+		</nav>
+	</header>
+	<main class="still">
+		<img src="/images/tessa-rampersad_1920x.jpg" alt="" width="1920" height="1440">
+		<div class="wrap lost">
+			<div>
+				<h1>Page not found</h1>
+				<p>The address is wrong, or the page has moved.</p>
+				<a href="/">To the front page</a>
 			</div>
-		<a class="logo" href="/"><img src="/images/logo.svg" alt="Sekvado" width="241" height="220" /></a>
-
-		<header id="header">
-			<h1>Wrong turn</h1>
-			<p>That page doesn't exist. <a href="/">Head back to the front page.</a></p>
-		</header>
-		<script src="assets/js/main.js"></script>
-	</body>
+			<div>
+				<section lang="da">
+					<h2>Siden findes ikke</h2>
+					<p>Adressen er forkert, eller siden er flyttet.</p>
+					<a href="/da/">Til forsiden</a>
+				</section>
+				<section lang="de">
+					<h2>Seite nicht gefunden</h2>
+					<p>Die Adresse ist falsch, oder die Seite wurde verschoben.</p>
+					<a href="/de/">Zur Startseite</a>
+				</section>
+			</div>
+		</div>
+	</main>
+	<footer class="wrap foot">
+		<span>© Sekvado ApS · Herstedvang 8, 2620 Albertslund, Denmark</span>
+		<nav aria-label="Footer">
+			<a href="/nyhedsbreve/" hreflang="da">Newsletters (in Danish)</a>
+			<a href="https://public.sekvado.com/privatlivspolitik" hreflang="da">Privacy policy (in Danish)</a>
+			<a href="https://public.sekvado.com/support">Support</a>
+		</nav>
+	</footer>
+</body>
 </html>

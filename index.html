@@ -1,62 +1,186 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-
-		<title>Sekvado — a social network for cyclists</title>
-		<meta name="description" content="Sekvado is a social network for cyclists: plan and follow rides, train and race with friends, and cheer each other on. Sign up to hear when we launch." />
-		<link rel="canonical" href="https://www.sekvado.com/" />
-
-		<!-- Social sharing -->
-		<meta property="og:type" content="website" />
-		<meta property="og:site_name" content="Sekvado" />
-		<meta property="og:title" content="Sekvado — a social network for cyclists" />
-		<meta property="og:description" content="Plan and follow rides, train and race with friends, and cheer each other on. Sign up to hear when we launch." />
-		<meta property="og:url" content="https://www.sekvado.com/" />
-		<meta property="og:image" content="https://www.sekvado.com/images/og.png" />
-		<meta property="og:image:width" content="1200" />
-		<meta property="og:image:height" content="630" />
-		<meta name="twitter:card" content="summary_large_image" />
-
-		<!-- Icons -->
-		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-		<link rel="icon" href="/favicon.ico" sizes="32x32" />
-		<link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-		<link rel="manifest" href="/site.webmanifest" />
-		<meta name="theme-color" content="#17181C" />
-
-		<link rel="preload" as="image" href="images/Riding_on_road_with_trees_1920x.jpg" />
-		<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-latin-wght-normal.woff2" crossorigin />
-		<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin-wght-normal.woff2" crossorigin />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><style>body.is-preload #bg { opacity: 1; }</style></noscript>
-	</head>
-	<body class="is-preload">
-
-		<!-- First slide is in the markup so it paints before JS runs; main.js
-		     reuses this element instead of creating a second copy. -->
-			<div id="bg">
-				<div class="visible top" style="background-image: url('images/Riding_on_road_with_trees_1920x.jpg'); background-position: center;"></div>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Sekvado for clubs and associations</title>
+	<meta name="description" content="Sekvado is for clubs and associations. Members, activities and finances are in one system, used by both the board and the members.">
+	<link rel="canonical" href="https://www.sekvado.com/">
+	<link rel="alternate" hreflang="en" href="https://www.sekvado.com/">
+	<link rel="alternate" hreflang="da" href="https://www.sekvado.com/da/">
+	<link rel="alternate" hreflang="de" href="https://www.sekvado.com/de/">
+	<link rel="alternate" hreflang="x-default" href="https://www.sekvado.com/">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Sekvado">
+	<meta property="og:title" content="Sekvado for clubs and associations">
+	<meta property="og:description" content="Sekvado is for clubs and associations. Members, activities and finances are in one system, used by both the board and the members.">
+	<meta property="og:url" content="https://www.sekvado.com/">
+	<meta property="og:image" content="https://www.sekvado.com/images/og.png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+	<link rel="icon" href="/favicon.ico" sizes="32x32">
+	<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+	<link rel="manifest" href="/site.webmanifest">
+	<meta name="theme-color" content="#17181C">
+	<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-latin-wght-normal.woff2" crossorigin>
+	<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin-wght-normal.woff2" crossorigin>
+	<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+	<header class="wrap bar">
+		<img src="/images/logo-horizontal.svg" alt="Sekvado" width="141" height="48">
+		<nav aria-label="Menu">
+			<a href="/da/" lang="da" hreflang="da">Dansk</a>
+			<a href="/de/" lang="de" hreflang="de">Deutsch</a>
+			<a href="https://public.sekvado.com/login">Sign in</a>
+		</nav>
+	</header>
+	<main>
+		<div class="photos">
+			<img class="slide s1" src="/images/tessa-rampersad_1920x.jpg" alt="" width="1920" height="1440" fetchpriority="high">
+			<img class="slide s2" src="/images/jannes-glas_1920x.jpg" alt="" width="1920" height="1106">
+			<img class="slide s3" src="/images/dylan-gillis_1920x.jpg" alt="" width="1920" height="1280">
+			<div class="wrap">
+				<h1>Your whole club in one place</h1>
+				<p>Sekvado is for clubs and associations. Members, activities and finances are in one system, used by both the board and the members.</p>
+				<a class="button" href="#contact">Contact us</a>
 			</div>
+			<label class="hold"><input type="checkbox" aria-label="Pause the photos"><span></span></label>
+		</div>
 
-		<!-- Logo -->
-			<img class="logo" src="images/logo.svg" alt="Sekvado" width="241" height="220" />
+		<div class="light"><div class="wrap uses">
+			<h2>What you can use Sekvado for</h2>
+			<section class="area people">
+				<div>
+					<h3>Members</h3>
+					<p>Keep track of who belongs to the club and how to reach them.</p>
+				</div>
+				<dl>
+					<div><dt>Member list</dt><dd>Names, teams and contact details</dd></div>
+					<div><dt>Messages</dt><dd>Conversations with people, teams and groups</dd></div>
+					<div><dt>Newsletters</dt><dd>In Club, by email and on your website</dd></div>
+					<div><dt>Volunteers</dt><dd>Hours and contributions</dd></div>
+				</dl>
+			</section>
+			<section class="area activities">
+				<div>
+					<h3>Activities</h3>
+					<p>Plan training, rides and meetings, and see who is coming.</p>
+				</div>
+				<dl>
+					<div><dt>Calendar</dt><dd>Activities and sign-up</dd></div>
+					<div><dt>Attendance</dt><dd>Who signed up and who came</dd></div>
+					<div><dt>Route planning</dt><dd>Routes and route collections</dd></div>
+					<div><dt>Equipment</dt><dd>Catalogue and handout</dd></div>
+				</dl>
+			</section>
+			<section class="area finance">
+				<div>
+					<h3>Finance</h3>
+					<p>Keep track of income and members’ expenses.</p>
+				</div>
+				<dl>
+					<div><dt>Charges</dt><dd>Membership fees, invoices and reminders</dd></div>
+					<div><dt>Expenses</dt><dd>Receipts and payouts</dd></div>
+					<div><dt>Fundraising</dt><dd>Donations and sponsorships</dd></div>
+					<div><dt>Chart of accounts</dt><dd>Coding receipts and invoices for your accounting software</dd></div>
+				</dl>
+			</section>
+			<section class="area club">
+				<div>
+					<h3>The club</h3>
+					<p>Present the club and keep its papers in order. The club’s data and files are stored on servers in the EU.</p>
+				</div>
+				<dl>
+					<div><dt>Website</dt><dd>Your own pages and membership sign-up</dd></div>
+					<div><dt>Organisation</dt><dd>Teams, units and organisation chart</dd></div>
+					<div><dt>Documents</dt><dd>Files and consents</dd></div>
+					<div><dt>Access</dt><dd>Roles and permissions</dd></div>
+				</dl>
+			</section>
+		</div></div>
 
-		<!-- Header -->
-			<header id="header">
-				<h1>STAY TUNED!</h1>
-				<p>We gather on the roads and trails. We ride, we race, we train. And we do these things not as nameless cyclists, but together with friends. We are united by our shared passion, yet each of us is unique.<br />
-				We never ride alone. We are part of a vibrant, engaging community that cares deeply about our shared vision and goals. Whether we get caught in the rain on a ride, plan or follow a route, compete with friends, cheer each other on, or give a kudo, our community is always with us.</p>
-			</header>
+		<div class="wrap apps">
+			<h2>For members, the board and visitors</h2>
+			<p class="intro">Members use Sekvado Club, and the board uses Sekvado Admin. The information is the same: when a member signs up for a training session, the board sees it in Admin. Both open in the browser: Club on phone and computer, Admin on computer and tablet.</p>
+			<div class="duo">
+				<div>
+					<h3>Members in Sekvado Club</h3>
+					<p>Members sign up for activities, read messages and see their payments.</p>
+					<a href="https://club.sekvado.com">Open Sekvado Club</a>
+				</div>
+				<picture>
+					<source media="(max-width: 699px)" srcset="/images/club-en-phone.png" width="780" height="1400">
+					<img src="/images/club-en.png" alt="The home page in Sekvado Club for the member Mette, with the next activity and what needs an answer" width="2560" height="1464" loading="lazy">
+				</picture>
+			</div>
+			<div class="duo flip">
+				<div>
+					<h3>The board in Sekvado Admin</h3>
+					<p>The board manages members, activities and finances. You decide who has access to what.</p>
+					<a href="https://admin.sekvado.com">Open Sekvado Admin</a>
+				</div>
+				<picture>
+					<source media="(max-width: 699px)" srcset="/images/admin-en-phone.png" width="1536" height="1520">
+					<img src="/images/admin-en.png" alt="The home page in Sekvado Admin for Anna from the board: next activity, overdue payments, requests and documents waiting, and members" width="2560" height="1464" loading="lazy">
+				</picture>
+			</div>
+			<div class="guest">
+				<h3>Visitors</h3>
+				<p>Visitors see your website, which you build and publish yourselves in Sekvado.</p>
+			</div>
+		</div>
 
-		<!-- Footer -->
-			<footer id="footer">
-				<ul class="copyright"><li><a href="https://public.sekvado.com/login">Sign in</a></li><li><a href="/nyhedsbreve/">Newsletters</a></li><li>Design: <a href="https://html5up.net" rel="noopener noreferrer">HTML5 UP</a></li></ul>
-			</footer>
-
-		<!-- Scripts -->
-			<script src="assets/js/main.js"></script>
-
-	</body>
+		<div class="light form" id="contact"><div class="wrap">
+			<div>
+				<h2>Want to know more?</h2>
+				<p>Write to us if you would like to see Sekvado, ask about the price or find out whether it suits you.</p>
+			</div>
+			<div id="contact-form">
+				<p>The form needs JavaScript. Turn it on, or write to <a href="mailto:info@sekvado.com">info@sekvado.com</a>.</p>
+				<!-- contact.js puts this in the line's place: a form in the page itself would put what the visitor wrote in the address when the script did not load. -->
+				<template>
+					<form novalidate>
+						<div class="field">
+							<label for="name">Name</label>
+							<input id="name" name="name" autocomplete="name" maxlength="100" required>
+							<p class="wrong" id="name-wrong" hidden>Fill in the field</p>
+						</div>
+						<div class="field">
+							<label for="email">Email</label>
+							<input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+							<p class="wrong" id="email-wrong" hidden>Enter your email, e.g. name@club.com</p>
+						</div>
+						<div class="field">
+							<label for="club">Club or association (optional)</label>
+							<input id="club" name="club" autocomplete="organization" maxlength="150">
+						</div>
+						<div class="field">
+							<label for="message">Message</label>
+							<textarea id="message" name="message" maxlength="5000" required></textarea>
+							<p class="wrong" id="message-wrong" hidden>Fill in the field</p>
+						</div>
+						<input class="website" name="website" autocomplete="off" tabindex="-1" aria-hidden="true">
+						<p>We only use your details to reply to you. <a href="https://public.sekvado.com/privatlivspolitik" hreflang="da">Read the privacy policy (in Danish)</a></p>
+						<p class="failed" role="alert" hidden><strong>Your message was not sent</strong><br>Try again in a moment, or write to <a href="mailto:info@sekvado.com">info@sekvado.com</a>. What you wrote is still here.</p>
+						<button class="button" data-sending="Sending…">Send message</button>
+					</form>
+					<p class="sent" role="status" tabindex="-1"><strong>Thank you for your message</strong><br>We will reply by email.</p>
+				</template>
+			</div>
+		</div></div>
+	</main>
+	<footer class="wrap foot">
+		<span>© Sekvado ApS · Herstedvang 8, 2620 Albertslund, Denmark</span>
+		<nav aria-label="Footer">
+			<a href="/nyhedsbreve/" hreflang="da">Newsletters (in Danish)</a>
+			<a href="https://public.sekvado.com/privatlivspolitik" hreflang="da">Privacy policy (in Danish)</a>
+			<a href="https://public.sekvado.com/support">Support</a>
+		</nav>
+	</footer>
+	<script src="/nyhedsbreve/config.js"></script>
+	<script src="/assets/js/contact.js"></script>
+</body>
 </html>
