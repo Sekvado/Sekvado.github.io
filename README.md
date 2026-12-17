@@ -6,7 +6,7 @@ template. Push to `master` and GitHub Pages deploys it.
 
 What the pages say and how they look is decided in Sekvado/Apps
 (`docs/architecture/`: the design system §5 and the language policy, both
-"sekvado.com's new pages (todo 168)").
+"sekvado.com's new pages (todo 168)" and "sekvado.com's tool cards (todo 171)").
 
 ## Layout
 
@@ -16,10 +16,10 @@ What the pages say and how they look is decided in Sekvado/Apps
 | `nyhedsbreve/` | The newsletter archive, in Danish: the list, and one newsletter at `vis/?id=…`. `newsletters.js` reads them from the backend |
 | `nyhedsbreve/config.js` | The API's address, for the newsletters and the contact form |
 | `404.html` | The not-found page, in the three languages |
-| `assets/css/site.css` | The one stylesheet |
+| `assets/css/site-2.css` | The one stylesheet (was `site.css` until todo 171) |
 | `assets/js/contact.js` | The contact form |
 | `images/`, `favicon.*`, `site.webmanifest` | Brand assets, photos and screenshots |
-| `assets/fonts/` | Outfit and Manrope as variable woff2, self-hosted (SIL OFL 1.1) |
+| `assets/fonts/` | Outfit for the headings, Atkinson Hyperlegible Next for the text and Atkinson Hyperlegible Mono for amounts, as variable woff2, self-hosted (SIL OFL 1.1); the Atkinson files are Sekvado/Apps' `packages/design-system/assets/fonts/` |
 
 Every link, stylesheet, script, font and photo is named from `/`, so `/da/` and
 a 404 at a deep address work.

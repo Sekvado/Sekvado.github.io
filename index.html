@@ -25,8 +25,8 @@
 	<link rel="manifest" href="/site.webmanifest">
 	<meta name="theme-color" content="#17181C">
 	<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-latin-wght-normal.woff2" crossorigin>
-	<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin-wght-normal.woff2" crossorigin>
-	<link rel="stylesheet" href="/assets/css/site.css">
+	<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" crossorigin>
+	<link rel="stylesheet" href="/assets/css/site-2.css">
 </head>
 <body>
 	<header class="wrap bar">
@@ -52,54 +52,102 @@
 
 		<div class="light"><div class="wrap uses">
 			<h2>What you can use Sekvado for</h2>
-			<section class="area people">
-				<div>
-					<h3>Members</h3>
-					<p>Keep track of who belongs to the club and how to reach them.</p>
-				</div>
-				<dl>
-					<div><dt>Member list</dt><dd>Names, teams and contact details</dd></div>
-					<div><dt>Messages</dt><dd>Conversations with people, teams and groups</dd></div>
-					<div><dt>Newsletters</dt><dd>In Club, by email and on your website</dd></div>
-					<div><dt>Volunteers</dt><dd>Hours and contributions</dd></div>
-				</dl>
-			</section>
-			<section class="area activities">
-				<div>
-					<h3>Activities</h3>
-					<p>Plan training, rides and meetings, and see who is coming.</p>
-				</div>
-				<dl>
-					<div><dt>Calendar</dt><dd>Activities and sign-up</dd></div>
-					<div><dt>Attendance</dt><dd>Who signed up and who came</dd></div>
-					<div><dt>Route planning</dt><dd>Routes and route collections</dd></div>
-					<div><dt>Equipment</dt><dd>Catalogue and handout</dd></div>
-				</dl>
-			</section>
-			<section class="area finance">
-				<div>
-					<h3>Finance</h3>
-					<p>Keep track of income and members’ expenses.</p>
-				</div>
-				<dl>
-					<div><dt>Charges</dt><dd>Membership fees, invoices and reminders</dd></div>
-					<div><dt>Expenses</dt><dd>Receipts and payouts</dd></div>
-					<div><dt>Fundraising</dt><dd>Donations and sponsorships</dd></div>
-					<div><dt>Chart of accounts</dt><dd>Coding receipts and invoices for your accounting software</dd></div>
-				</dl>
-			</section>
-			<section class="area club">
-				<div>
-					<h3>The club</h3>
-					<p>Present the club and keep its papers in order. The club’s data and files are stored on servers in the EU.</p>
-				</div>
-				<dl>
-					<div><dt>Website</dt><dd>Your own pages and membership sign-up</dd></div>
-					<div><dt>Organisation</dt><dd>Teams, units and organisation chart</dd></div>
-					<div><dt>Documents</dt><dd>Files and consents</dd></div>
-					<div><dt>Access</dt><dd>Roles and permissions</dd></div>
-				</dl>
-			</section>
+			<div class="tools">
+				<article class="area people">
+					<div class="pic" aria-hidden="true">
+						<svg class="rings" width="420" height="420" viewBox="0 0 420 420"><circle cx="210" cy="210" r="150" stroke-width="28"/><circle cx="210" cy="210" r="205" stroke-width="2"/></svg>
+						<div class="mini list"><p class="head"><b>Member list</b><span class="count">86</span></p>
+							<p class="member"><span class="av">MH</span><span><b>Mette Holm</b><span class="s">Road A · 22 34 56 78</span></span><span class="tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Active</span></p>
+							<p class="member"><span class="av">JK</span><span><b>Jonas Krag</b><span class="s">MTB · jonas@post.dk</span></span><span class="tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Active</span></p>
+							<p class="member"><span class="av">SL</span><span><b>Sara Lind</b><span class="s">Youth · 40 11 22 33</span></span><span class="tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Active</span></p>
+						</div>
+						<div class="mini chat"><p class="head"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><b>Road A</b><span class="s">12 people</span></p>
+							<p class="said"><span class="av">MH</span><span>We meet at the clubhouse on Sunday at 9:00.</span></p>
+							<p class="reply"><span>I’ll bring cake.</span></p>
+						</div>
+					</div>
+					<div class="text">
+						<h3>Members</h3>
+						<p>Keep track of who belongs to the club and how to reach them.</p>
+						<dl>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>Member list</dt><dd>Names, teams and contact details</dd></div>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span>Messages</dt><dd>Conversations with people, teams and groups</dd></div>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg></span>Newsletters</dt><dd>In Club, by email and on your website</dd></div>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>Volunteers</dt><dd>Hours and contributions</dd></div>
+						</dl>
+					</div>
+				</article>
+				<article class="area activities">
+					<div class="pic" aria-hidden="true">
+						<svg class="rings" width="420" height="420" viewBox="0 0 420 420"><circle cx="210" cy="210" r="150" stroke-width="28"/><circle cx="210" cy="210" r="205" stroke-width="2"/></svg>
+						<div class="mini ride"><p class="head"><b>Sunday ride</b><span class="s">92.0 km · 640 hm</span></p>
+							<svg class="map" width="256" height="168" viewBox="0 0 256 168"><path d="M28 132 C 18 100, 40 70, 72 76 S 112 44, 150 36 S 226 22, 236 62 S 214 112, 186 122 S 132 150, 92 146 S 44 150, 40 136" stroke="#FFF" stroke-width="7"/><path d="M28 132 C 18 100, 40 70, 72 76 S 112 44, 150 36 S 226 22, 236 62 S 214 112, 186 122 S 132 150, 92 146 S 44 150, 40 136" stroke="#3A8F29" stroke-width="3.5"/><circle cx="28" cy="132" r="6" fill="#FFF" stroke="#17181C" stroke-width="3"/><circle cx="40" cy="136" r="5" fill="#17181C"/></svg>
+						</div>
+						<div class="mini event"><p class="when">Sun 10/01/2027 · 09:00</p><p><b>Sunday ride, Road A</b></p>
+							<p class="bar-row"><span>Registered</span><b>14</b></p><p class="meter"><span></span></p>
+							<p class="bar-row"><span>Attended</span><b>11</b></p><p class="meter done"><span></span></p>
+							<p class="faces"><span class="av">MH</span><span class="av leaf">JK</span><span class="av sky">SL</span><span class="s">and 11 others</span></p>
+						</div>
+					</div>
+					<div class="text">
+						<h3>Activities</h3>
+						<p>Plan training, rides and meetings, and see who is coming.</p>
+						<dl>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg></span>Calendar</dt><dd>Activities and sign-up</dd></div>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="16 11 18 13 22 9"/></svg></span>Attendance</dt><dd>Who signed up and who came</dd></div>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg></span>Route planning</dt><dd>Routes and route collections</dd></div>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span>Equipment</dt><dd>Catalogue and handout</dd></div>
+						</dl>
+					</div>
+				</article>
+				<article class="area finance">
+					<div class="pic" aria-hidden="true">
+						<svg class="rings" width="420" height="420" viewBox="0 0 420 420"><circle cx="210" cy="210" r="150" stroke-width="28"/><circle cx="210" cy="210" r="205" stroke-width="2"/></svg>
+						<div class="mini bill"><p class="head"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><b>Membership fee 2027</b></p>
+							<p class="amount">DKK 790.00</p><p class="s">Due 31/01/2027</p>
+							<p class="foot-row"><span class="tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Paid</span><span class="s">Paid 22/01/2027</span></p>
+						</div>
+						<div class="mini outlay"><p class="head"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg><b>Expenses</b><span class="tag wait"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></svg>Submitted</span></p>
+							<p class="line"><b>Coffee for club night</b><span class="mono">DKK 184.50</span></p><p class="s">Receipt attached · Mette Holm</p>
+							<p class="account">2510 Meeting expenses</p>
+						</div>
+					</div>
+					<div class="text">
+						<h3>Finance</h3>
+						<p>Keep track of income and members’ expenses.</p>
+						<dl>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>Charges</dt><dd>Membership fees, invoices and reminders</dd></div>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></span>Expenses</dt><dd>Receipts and payouts</dd></div>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></span>Fundraising</dt><dd>Donations and sponsorships</dd></div>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>Chart of accounts</dt><dd>Coding receipts and invoices for your accounting software</dd></div>
+						</dl>
+					</div>
+				</article>
+				<article class="area club">
+					<div class="pic" aria-hidden="true">
+						<svg class="rings" width="420" height="420" viewBox="0 0 420 420"><circle cx="210" cy="210" r="150" stroke-width="28"/><circle cx="210" cy="210" r="205" stroke-width="2"/></svg>
+						<div class="mini site"><p class="chrome"><span></span><span></span><span></span><span class="url">klubben.dk</span></p>
+							<p class="hero"><b>Welcome to the club</b><span>Training, rides and community all year round.</span></p>
+							<p class="menu"><span>About the club</span><span>Teams</span><span>Calendar</span></p>
+						</div>
+						<div class="mini chart"><p class="head"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg><b>Organisation</b></p>
+							<p class="top">Board</p><p class="tree"></p>
+							<p class="units"><span>Road</span><span>MTB</span><span>Youth</span></p>
+						</div>
+						<p class="eu"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Servers in the EU</p>
+					</div>
+					<div class="text">
+						<h3>The club</h3>
+						<p>Present the club and keep its papers in order. The club’s data and files are stored on servers in the EU.</p>
+						<dl>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>Website</dt><dd>Your own pages and membership sign-up</dd></div>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg></span>Organisation</dt><dd>Teams, units and organisation chart</dd></div>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></span>Documents</dt><dd>Files and consents</dd></div>
+							<div><dt><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>Access</dt><dd>Roles and permissions</dd></div>
+						</dl>
+					</div>
+				</article>
+			</div>
 		</div></div>
 
 		<div class="wrap apps">
