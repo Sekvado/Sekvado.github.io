@@ -16,7 +16,7 @@ What the pages say and how they look is decided in Sekvado/Apps
 | `index.html`, `da/`, `de/` | The front page in English, Danish and German. Change all three |
 | `nyhedsbreve/` | The newsletter archive, in Danish: the list, and one newsletter at `vis/?id=…`. `newsletters.js` reads them from the backend |
 | `nyhedsbreve/config.js` | The API's address, for the newsletters, the contact form and "Try it free" |
-| `404.html` | The not-found page, in the three languages |
+| `404.html` | The not-found page, in the three languages. Sends a follow link, `/f/<code>`, on to Public (Sekvado/Apps, todo 173) |
 | `assets/css/site-3.css` | The one stylesheet. `site-2.css` is its former name, kept for pages a browser still has from before todo 176; delete it with the next change |
 | `assets/js/contact.js` | The contact form |
 | `assets/js/trial.js` | Shows "Try it free" on the front pages while self-service is open in Platform |
