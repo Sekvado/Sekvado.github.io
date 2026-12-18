@@ -3,6 +3,11 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- A follow link, sekvado.com/f/<code>, is a page of Public's (todo 173); this site has no server to redirect it. -->
+	<script>
+		var follow = /^\/f\/([A-Za-z0-9-]{1,20})\/?$/.exec(location.pathname);
+		if (follow) location.replace('https://public.sekvado.com/f/' + follow[1]);
+	</script>
 	<title>Page not found — Sekvado</title>
 	<meta name="robots" content="noindex">
 	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
