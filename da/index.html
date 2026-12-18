@@ -26,7 +26,9 @@
 	<meta name="theme-color" content="#17181C">
 	<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-latin-wght-normal.woff2" crossorigin>
 	<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" crossorigin>
-	<link rel="stylesheet" href="/assets/css/site-2.css">
+	<link rel="stylesheet" href="/assets/css/site-3.css">
+	<script src="/nyhedsbreve/config.js"></script>
+	<script src="/assets/js/trial.js"></script>
 </head>
 <body>
 	<header class="wrap bar">
@@ -45,7 +47,13 @@
 			<div class="wrap">
 				<h1>Hele klubben samlet ét sted</h1>
 				<p>Sekvado er til klubber og foreninger. Medlemmer, aktiviteter og økonomi ligger i ét system, som både bestyrelsen og medlemmerne bruger.</p>
-				<a class="button" href="#contact">Kontakt os</a>
+				<div class="start">
+					<div class="trial">
+						<a class="button" href="https://public.sekvado.com/opret-bruger">Prøv gratis</a>
+						<p>Gratis i 30 dage.</p>
+					</div>
+					<a class="button" href="#contact">Kontakt os</a>
+				</div>
 			</div>
 			<label class="hold"><input type="checkbox" aria-label="Sæt billederne på pause"><span></span></label>
 		</div>
@@ -185,6 +193,7 @@
 			<div>
 				<h2>Vil I høre mere?</h2>
 				<p>Skriv, hvis I vil se Sekvado, kende prisen eller høre, om det passer til jer.</p>
+				<p class="trial">Eller <a href="https://public.sekvado.com/opret-bruger">prøv gratis i 30 dage</a></p>
 			</div>
 			<div id="contact-form">
 				<p>Formularen kræver JavaScript. Slå det til, eller skriv til <a href="mailto:info@sekvado.com">info@sekvado.com</a>.</p>
@@ -228,7 +237,6 @@
 			<a href="https://public.sekvado.com/support">Support</a>
 		</nav>
 	</footer>
-	<script src="/nyhedsbreve/config.js"></script>
 	<script src="/assets/js/contact.js"></script>
 </body>
 </html>

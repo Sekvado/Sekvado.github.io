@@ -6,7 +6,8 @@ template. Push to `master` and GitHub Pages deploys it.
 
 What the pages say and how they look is decided in Sekvado/Apps
 (`docs/architecture/`: the design system §5 and the language policy, both
-"sekvado.com's new pages (todo 168)" and "sekvado.com's tool cards (todo 171)").
+"sekvado.com's new pages (todo 168)", "sekvado.com's tool cards (todo 171)" and
+"Try it free on sekvado.com (todo 176)").
 
 ## Layout
 
@@ -14,10 +15,11 @@ What the pages say and how they look is decided in Sekvado/Apps
 | --- | --- |
 | `index.html`, `da/`, `de/` | The front page in English, Danish and German. Change all three |
 | `nyhedsbreve/` | The newsletter archive, in Danish: the list, and one newsletter at `vis/?id=…`. `newsletters.js` reads them from the backend |
-| `nyhedsbreve/config.js` | The API's address, for the newsletters and the contact form |
+| `nyhedsbreve/config.js` | The API's address, for the newsletters, the contact form and "Try it free" |
 | `404.html` | The not-found page, in the three languages |
-| `assets/css/site-2.css` | The one stylesheet (was `site.css` until todo 171) |
+| `assets/css/site-3.css` | The one stylesheet. `site-2.css` is its former name, kept for pages a browser still has from before todo 176; delete it with the next change |
 | `assets/js/contact.js` | The contact form |
+| `assets/js/trial.js` | Shows "Try it free" on the front pages while self-service is open in Platform |
 | `images/`, `favicon.*`, `site.webmanifest` | Brand assets, photos and screenshots |
 | `assets/fonts/` | Outfit for the headings, Atkinson Hyperlegible Next for the text and Atkinson Hyperlegible Mono for amounts, as variable woff2, self-hosted (SIL OFL 1.1); the Atkinson files are Sekvado/Apps' `packages/design-system/assets/fonts/` |
 
@@ -25,7 +27,8 @@ Every link, stylesheet, script, font and photo is named from `/`, so `/da/` and
 a 404 at a deep address work.
 
 GitHub Pages lets a browser keep a file for 10 minutes. When a stylesheet or a
-script changes together with the markup, give it a new file name.
+script changes together with the markup, give it a new file name, and keep the
+old file until the next change: a page the browser still has asks for it.
 
 ## The contact form
 
@@ -44,8 +47,8 @@ analytics.
 
 Fonts, icons and photos come from this repository. The only other address the
 pages call is Sekvado's API: the newsletter pages when they open, and the front
-page first when the visitor enters a field in the form. A newsletter's photos
-come from Sekvado's file server.
+page when it opens (is self-service open?) and when the visitor enters a field
+in the form. A newsletter's photos come from Sekvado's file server.
 
 ## Photos
 
