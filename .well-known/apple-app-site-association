@@ -1,0 +1,10 @@
+{
+	"applinks": {
+		"details": [
+			{
+				"appIDs": ["UPANWBMH4V.com.sekvado.club"],
+				"components": [{ "/": "/f/*", "comment": "A follow link opens in Sekvado Club on an iPhone that has it (todo 173)" }]
+			}
+		]
+	}
+}
