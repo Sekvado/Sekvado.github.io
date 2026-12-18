@@ -36,7 +36,7 @@
 	// The button is only marked as disabled, so the focus stays on it; a press or Enter meanwhile is ignored.
 	let sending = false;
 
-	// Read when the visitor enters a field, so an ordinary visit calls nobody. Each is sent once.
+	// Read when the visitor enters a field, so an ordinary visit asks for no form. Each is sent once.
 	let reading = null;
 	form.addEventListener('focusin', (event) => {
 		if (!sending && event.target.matches('.field *')) reading ??= readForm().catch(() => null);
