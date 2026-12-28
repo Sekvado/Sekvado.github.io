@@ -18,7 +18,7 @@ What the pages say and how they look is decided in Sekvado/Apps
 | `nyhedsbreve/config.js` | The API's address, for the newsletters, the contact form and "Try it free" |
 | `404.html` | The not-found page, in the three languages. Sends a follow link, `/f/<code>`, on to Public (Sekvado/Apps, todo 173) |
 | `.well-known/apple-app-site-association` | Tells an iPhone that Sekvado Club opens `/f/<code>` (Sekvado/Apps, todo 173). `.nojekyll` beside it: without it GitHub Pages leaves out folders that begin with a dot |
-| `assets/css/site-3.css` | The one stylesheet. `site-2.css` is its former name, kept for pages a browser still has from before todo 176; delete it with the next change |
+| `assets/css/site-3.css` | The one stylesheet. |
 | `assets/js/contact.js` | The contact form |
 | `assets/js/trial.js` | Shows "Try it free" on the front pages while self-service is open in Platform |
 | `images/`, `favicon.*`, `site.webmanifest` | Brand assets, photos and screenshots |
