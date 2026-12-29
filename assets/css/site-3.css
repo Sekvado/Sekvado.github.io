@@ -358,7 +358,7 @@ form .button { justify-self: start; }
 }
 
 @media (max-width: 699px) {
-	.bar img { height: 40px; }
+	.bar img { width: 120px; height: auto; }
 	.bar nav { gap: 14px; }
 	.s1 { object-position: 60% 50%; }
 	.s2 { object-position: 58% 50%; }
